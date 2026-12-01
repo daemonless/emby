@@ -34,7 +34,8 @@ LABEL org.opencontainers.image.title="Emby" \
       io.daemonless.packages="${PACKAGES}"
 
 # Install runtime dependencies
-RUN pkg update && \
+RUN pkg-slim enable && \
+    pkg update && \
     pkg install -y ${PACKAGES} && \
     pkg clean -ay && \
     rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
