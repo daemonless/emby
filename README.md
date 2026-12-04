@@ -19,14 +19,8 @@ Personal media server with apps on just about every device.
 | **Source** | [https://github.com/MediaBrowser/Emby](https://github.com/MediaBrowser/Emby) |
 | **Website** | [https://emby.media/](https://emby.media/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` / `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-| `beta` | **Upstream Binary**. Built from official release. | Alternative build. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -36,7 +30,7 @@ Before deploying, ensure your host environment is ready. See the [Quick Start Gu
 ```yaml
 services:
   emby:
-    image: "ghcr.io/daemonless/emby:pkg"
+    image: "ghcr.io/daemonless/emby:latest"
     container_name: emby
     environment:
       - PUID=1000  # User ID for the application process
@@ -99,7 +93,7 @@ volumes:
 ```
 # Makejail
 
-ARG tag=pkg
+ARG tag=latest
 
 OPTION container=boot
 OPTION overwrite=force
@@ -126,6 +120,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Emby** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install emby
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -135,7 +137,7 @@ Save the files above, then run `appjail-director up`.
 services:
   emby:
     name: emby
-    image: "ghcr.io/daemonless/emby:pkg"
+    image: "ghcr.io/daemonless/emby:latest"
     network:
       - mode: host
     environment:
@@ -170,6 +172,12 @@ Open `http://<server>:8096` from another machine (the server's own browser can't
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `8096` | TCP | Web UI |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` / `pkg` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+| `beta` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
