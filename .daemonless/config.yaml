@@ -1,18 +1,18 @@
 build:
   auto_version: true
   variants:
-    # NOTE: upstream binary (4.9.5.0) has a transcoding regression on FreeBSD.
-    # :latest is aliased to :pkg (4.9.3.0 via quarterly pkgs) until fixed.
-    - tag: pkg
-      containerfile: Containerfile.pkg
-      aliases: [latest]
+    # NOTE: upstream binary (4.9.5.0) has a transcoding regression on FreeBSD,
+    # and 15.1 quarterly (2026Q4) lacks dotnet8/emby-server until 2027Q1.
     - tag: pkg-latest
       containerfile: Containerfile.pkg
+      default: true
+      aliases: [latest, pkg]
       args:
         BASE_VERSION: "15.1-latest"
     - tag: beta
       containerfile: Containerfile
       args:
+        BASE_VERSION: "15.1-latest"
         UPSTREAM_URL: "https://api.github.com/repos/MediaBrowser/Emby.Releases/releases"
         UPSTREAM_JQ: "[.[] | select(.prerelease)] | first | .tag_name"
 
