@@ -3,7 +3,7 @@ FROM ghcr.io/daemonless/base-exec:${BASE_VERSION}
 
 ARG FREEBSD_ARCH=amd64
 ARG PKG_NAME="emby-server"
-ARG PACKAGES="${PKG_NAME}"
+ARG PACKAGES="${PKG_NAME} libva-intel-media-driver mesa-dri"
 ARG UPSTREAM_URL="https://api.github.com/repos/MediaBrowser/Emby.Releases/releases/latest"
 ARG UPSTREAM_JQ=".tag_name"
 {%- if ports %}
