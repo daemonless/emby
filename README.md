@@ -19,6 +19,37 @@ Personal media server with apps on just about every device.
 | **Source** | [https://github.com/MediaBrowser/Emby](https://github.com/MediaBrowser/Emby) |
 | **Website** | [https://emby.media/](https://emby.media/) |
 
+## Hardware Acceleration (VA-API)
+
+Intel and AMD GPU hardware transcoding is supported via VA-API. The image
+includes `libva`, `mesa-dri`, `libva-intel-media-driver`, and
+`intel-media-sdk`.
+
+1. Install and load the host DRM kernel module (for example `i915kms` on
+   Intel or `amdgpu` on AMD):
+   ```sh
+   pkg install drm-kmod
+   sysrc kld_list+="i915kms"
+   kldload i915kms
+   ls -la /dev/dri
+   ```
+
+2. Pass the render node into the container:
+   - **With fjord:** Enable **Use host GPU** during install (or in Stack
+     Settings). Fjord configures FreeBSD Podman via OCI CDI
+     (`/var/run/cdi/fjord-gpu.json`, exposing only `/dev/dri/renderD*` and
+     mode `0660` `/dev/drm/*` without modifying `/etc/devfs.rules`) and
+     FreeBSD AppJail via per-jail devfs rules, and sets `VIDEO_GID`
+     automatically.
+   - **Standalone Podman on FreeBSD:** Create a CDI spec in `/var/run/cdi/`
+     with `devfs` mount rules unhiding `dri`, `dri/renderD*`, `drm`, and
+     `drm/<N>` (`mode 0660 group 44`), then run with
+     `--device <kind>=all -e VIDEO_GID=44`.
+
+3. In Emby: **Settings -> Transcoding** -> enable hardware acceleration
+   (VA-API). Note that Emby requires an Emby Premiere subscription for
+   hardware transcoding.
+
 ## Prerequisites
 
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.

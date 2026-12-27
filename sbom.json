@@ -1,197 +1,197 @@
 {
-  "generated": "2026-12-17T16:50:13Z",
+  "generated": "2026-12-27T21:20:49Z",
   "image": "emby",
   "tags": {
     "beta": {
-      "app_version": "4.11.0.26",
+      "app_version": "4.11.0.28",
       "arch": "amd64",
-      "generated": "2026-12-17T16:46:22Z",
+      "generated": "2026-12-27T21:16:16Z",
       "packages": {
         "dotnet": [
           {
             "name": "Emby.ActivityLog",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Api",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Codecs",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Codecs.Dxva",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Drawing",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Drawing.LibVips",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Drawing.Skia",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Extensions",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.FFmpegBinaries.Linux",
             "purl": "",
-            "version": "2026.12.14.1"
+            "version": "2026.12.22"
           },
           {
             "name": "Emby.FFmpegBinaries.Mac",
             "purl": "",
-            "version": "2026.12.14.1"
+            "version": "2026.12.22"
           },
           {
             "name": "Emby.FFmpegBinaries.Windows",
             "purl": "",
-            "version": "2026.12.14.1"
+            "version": "2026.12.22"
           },
           {
             "name": "Emby.Ffmpeg",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Ffmpeg.Base",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Ffmpeg.GraphModel",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Ffmpeg.Lib",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.LiveTV",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.LocalMetadata",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Media.Model",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.MediaEncoding.Logic",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.MediaEncoding.Model",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.MediaEncoding.Remote",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.MediaEncoding.Settings",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Naming",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Notifications",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Photos",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.ProcessRun",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Providers",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Resources",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Server.Connect",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Server.Implementations",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Server.MediaEncoding",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Server.Sync",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Sqlite",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Web",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Web.GenericEdit",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Emby.Web.GenericUI",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "EmbyServer",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "Grynwald.MarkdownGenerator",
@@ -221,17 +221,17 @@
           {
             "name": "MediaBrowser.Common",
             "purl": "",
-            "version": "4.11.0.26-beta"
+            "version": "4.11.0.28-beta"
           },
           {
             "name": "MediaBrowser.Model",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "MediaBrowser.Server.Core",
             "purl": "",
-            "version": "4.11.0.26-beta"
+            "version": "4.11.0.28-beta"
           },
           {
             "name": "Microsoft.ApplicationInsights",
@@ -836,7 +836,7 @@
           {
             "name": "RSSDP",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "SMBLibrary",
@@ -851,7 +851,7 @@
           {
             "name": "SQLitePCLRawEx.core",
             "purl": "",
-            "version": "4.11.0.26"
+            "version": "4.11.0.28"
           },
           {
             "name": "ServiceStack.Text.Core",
@@ -1137,6 +1137,13 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "FreeBSD-clibs-lib32",
+            "version": "15.1p4"
+          },
+          {
+            "licenses": [
               "CDDL-1.0"
             ],
             "name": "FreeBSD-ctf-lib",
@@ -1393,7 +1400,7 @@
               "MIT"
             ],
             "name": "dotnet8",
-            "version": "8.0.34"
+            "version": "8.0.34_1"
           },
           {
             "licenses": [
@@ -1407,7 +1414,7 @@
               "UNKNOWN"
             ],
             "name": "emby-server",
-            "version": "4.11.0.26_1"
+            "version": "4.11.0.28_1"
           },
           {
             "licenses": [
@@ -1469,6 +1476,13 @@
           },
           {
             "licenses": [
+              "MIT"
+            ],
+            "name": "gmmlib",
+            "version": "22.10.2"
+          },
+          {
+            "licenses": [
               "MPL20",
               "LGPL21",
               "GPLv2"
@@ -1526,7 +1540,7 @@
               "ZLIB"
             ],
             "name": "jpeg-turbo",
-            "version": "3.2.1_1"
+            "version": "3.2.2"
           },
           {
             "licenses": [
@@ -1540,7 +1554,7 @@
               "MIT"
             ],
             "name": "krb5",
-            "version": "1.22.3_1"
+            "version": "1.22.5"
           },
           {
             "licenses": [
@@ -1581,6 +1595,13 @@
             "licenses": [
               "MIT"
             ],
+            "name": "libXdamage",
+            "version": "1.1.7"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
             "name": "libXdmcp",
             "version": "1.1.5_1"
           },
@@ -1609,8 +1630,29 @@
             "licenses": [
               "MIT"
             ],
+            "name": "libXrandr",
+            "version": "1.5.5_1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
             "name": "libXrender",
             "version": "0.9.13_1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libXv",
+            "version": "1.0.13_1,1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libXxf86vm",
+            "version": "1.1.7_1"
           },
           {
             "licenses": [
@@ -1639,6 +1681,13 @@
             ],
             "name": "libdeflate",
             "version": "1.26"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "libdisplay-info",
+            "version": "0.4.0"
           },
           {
             "licenses": [
@@ -1673,7 +1722,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -1681,7 +1730,7 @@
               "APACHE20"
             ],
             "name": "libglvnd",
-            "version": "1.7.0"
+            "version": "1.7.1"
           },
           {
             "licenses": [
@@ -1717,7 +1766,7 @@
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.71.0_1"
+            "version": "1.72.0"
           },
           {
             "licenses": [
@@ -1731,7 +1780,7 @@
               "MIT"
             ],
             "name": "libpciaccess",
-            "version": "0.19"
+            "version": "0.19.1"
           },
           {
             "licenses": [
@@ -1745,7 +1794,7 @@
               "LGPL20"
             ],
             "name": "librsvg2-rust",
-            "version": "2.63.4_1"
+            "version": "2.63.4_2"
           },
           {
             "licenses": [
@@ -1804,6 +1853,14 @@
           },
           {
             "licenses": [
+              "MIT",
+              "BSD3CLAUSE"
+            ],
+            "name": "libva-intel-media-driver",
+            "version": "26.3.5"
+          },
+          {
+            "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "libvorbis",
@@ -1825,10 +1882,36 @@
           },
           {
             "licenses": [
+              "MIT"
+            ],
+            "name": "libxshmfence",
+            "version": "1.3.3"
+          },
+          {
+            "licenses": [
               "GPLv2+"
             ],
             "name": "libzvbi",
             "version": "0.2.44_1"
+          },
+          {
+            "licenses": [
+              "PD",
+              "MIT",
+              "BSD3CLAUSE",
+              "LLVM",
+              "LLVM2",
+              "REGEX"
+            ],
+            "name": "llvm19",
+            "version": "19.1.7_6"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "lua53",
+            "version": "5.3.6_2"
           },
           {
             "licenses": [
@@ -1844,6 +1927,20 @@
             ],
             "name": "mbedtls3",
             "version": "3.6.7"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "mesa-dri",
+            "version": "26.2.2_2"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "mesa-libs",
+            "version": "26.2.2_2"
           },
           {
             "licenses": [
@@ -1871,7 +1968,7 @@
               "APACHE20"
             ],
             "name": "opencl",
-            "version": "3.1.1_1"
+            "version": "3.1.3"
           },
           {
             "licenses": [
@@ -1892,7 +1989,15 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49_1"
+            "version": "10.50"
+          },
+          {
+            "licenses": [
+              "Artistic-dist",
+              "GPL-1.0-only"
+            ],
+            "name": "perl5",
+            "version": "5.42.3_1"
           },
           {
             "licenses": [
@@ -1906,14 +2011,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.4"
+            "version": "2.10.0"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.3"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -1953,6 +2058,20 @@
           },
           {
             "licenses": [
+              "NCSA"
+            ],
+            "name": "spirv-llvm-translator-llvm19",
+            "version": "19.1.25"
+          },
+          {
+            "licenses": [
+              "APACHE20"
+            ],
+            "name": "spirv-tools",
+            "version": "2026.5"
+          },
+          {
+            "licenses": [
               "PD"
             ],
             "name": "sqlite3",
@@ -1970,7 +2089,7 @@
               "APACHE20"
             ],
             "name": "tesseract",
-            "version": "5.5.5"
+            "version": "5.5.6"
           },
           {
             "licenses": [
@@ -2033,7 +2152,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 218,
-        "freebsd": 129,
+        "freebsd": 145,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -2041,13 +2160,13 @@
         "python": 1,
         "ruby": 0,
         "rust": 0,
-        "total": 348
+        "total": 364
       }
     },
     "pkg-latest": {
       "app_version": "4.9.3.0_7",
       "arch": "amd64",
-      "generated": "2026-12-17T16:47:44Z",
+      "generated": "2026-12-27T21:17:25Z",
       "packages": {
         "dotnet": [
           {
@@ -3465,7 +3584,7 @@
               "MIT"
             ],
             "name": "dotnet8",
-            "version": "8.0.34"
+            "version": "8.0.34_1"
           },
           {
             "licenses": [
@@ -3494,7 +3613,7 @@
               "GPLv3+"
             ],
             "name": "ffmpeg",
-            "version": "9.0.2_5,1"
+            "version": "9.1,1"
           },
           {
             "licenses": [
@@ -3572,6 +3691,13 @@
             ],
             "name": "glslang",
             "version": "16.7.0_1"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
+            "name": "gmmlib",
+            "version": "22.10.2"
           },
           {
             "licenses": [
@@ -3654,7 +3780,7 @@
               "ZLIB"
             ],
             "name": "jpeg-turbo",
-            "version": "3.2.1_1"
+            "version": "3.2.2"
           },
           {
             "licenses": [
@@ -3668,7 +3794,7 @@
               "MIT"
             ],
             "name": "krb5",
-            "version": "1.22.3_1"
+            "version": "1.22.5"
           },
           {
             "licenses": [
@@ -3885,7 +4011,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -3893,7 +4019,7 @@
               "APACHE20"
             ],
             "name": "libglvnd",
-            "version": "1.7.0"
+            "version": "1.7.1"
           },
           {
             "licenses": [
@@ -3921,7 +4047,7 @@
               "GPLv3+"
             ],
             "name": "libimagequant",
-            "version": "4.4.1_8"
+            "version": "4.4.1_9"
           },
           {
             "licenses": [
@@ -3950,7 +4076,7 @@
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.71.0_1"
+            "version": "1.72.0"
           },
           {
             "licenses": [
@@ -3964,14 +4090,14 @@
               "MIT"
             ],
             "name": "libpciaccess",
-            "version": "0.19"
+            "version": "0.19.1"
           },
           {
             "licenses": [
               "LGPL21+"
             ],
             "name": "libplacebo",
-            "version": "7.387.0"
+            "version": "7.387.0_1"
           },
           {
             "licenses": [
@@ -3993,7 +4119,7 @@
               "LGPL20"
             ],
             "name": "librsvg2-rust",
-            "version": "2.63.4_1"
+            "version": "2.63.4_2"
           },
           {
             "licenses": [
@@ -4079,6 +4205,14 @@
             ],
             "name": "libva",
             "version": "2.24.1"
+          },
+          {
+            "licenses": [
+              "MIT",
+              "BSD3CLAUSE"
+            ],
+            "name": "libva-intel-media-driver",
+            "version": "26.3.5"
           },
           {
             "licenses": [
@@ -4173,6 +4307,13 @@
             "licenses": [
               "MIT"
             ],
+            "name": "mesa-dri",
+            "version": "26.2.2_2"
+          },
+          {
+            "licenses": [
+              "MIT"
+            ],
             "name": "mesa-libs",
             "version": "26.2.2_2"
           },
@@ -4238,7 +4379,7 @@
               "APACHE20"
             ],
             "name": "opencl",
-            "version": "3.1.1_1"
+            "version": "3.1.3"
           },
           {
             "licenses": [
@@ -4302,7 +4443,7 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49_1"
+            "version": "10.50"
           },
           {
             "licenses": [
@@ -4324,14 +4465,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.4"
+            "version": "2.10.0"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.3"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -4446,7 +4587,7 @@
               "APACHE20"
             ],
             "name": "tesseract",
-            "version": "5.5.5"
+            "version": "5.5.6"
           },
           {
             "licenses": [
@@ -4549,7 +4690,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 211,
-        "freebsd": 198,
+        "freebsd": 201,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -4557,7 +4698,7 @@
         "python": 2,
         "ruby": 0,
         "rust": 0,
-        "total": 411
+        "total": 414
       }
     }
   }
