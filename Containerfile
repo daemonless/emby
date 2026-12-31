@@ -4,7 +4,7 @@
 # Source: Containerfile.j2
 # --------------------------------------------------------------------------
 
-ARG BASE_VERSION=15.1-latest
+ARG BASE_VERSION=15-latest
 FROM ghcr.io/daemonless/base-exec:${BASE_VERSION}
 
 ARG FREEBSD_ARCH=amd64
@@ -23,7 +23,7 @@ LABEL org.opencontainers.image.title="Emby" \
       org.opencontainers.image.licenses="LicenseRef-Emby-EULA" \
       org.opencontainers.image.vendor="daemonless" \
       org.opencontainers.image.authors="daemonless" \
-      io.daemonless.category="Media Servers" \
+      io.daemonless.category="Media & Photos" \
       io.daemonless.port="8096" \
       io.daemonless.volumes="/config" \
       org.freebsd.jail.allow.mlock="required" \
@@ -41,7 +41,8 @@ RUN pkg-slim enable && \
     rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
 
 # Download and install Emby Server from upstream
-RUN VERSION=$(fetch -qo - "${UPSTREAM_URL}" | jq -r "${UPSTREAM_JQ}") && \
+RUN --mount=type=secret,id=github_token \
+    VERSION=$(daemonless fetch --jq "${UPSTREAM_JQ}" "${UPSTREAM_URL}") && \
     fetch -o /tmp/emby-server.pkg \
       "https://github.com/MediaBrowser/Emby.Releases/releases/download/${VERSION}/emby-server-freebsd15_${VERSION}_amd64.pkg" && \
     pkg add /tmp/emby-server.pkg && \
