@@ -3,7 +3,7 @@ name: emby
 x-daemonless:
   title: "Emby"
   icon: ":simple-emby:"
-  category: "Media Servers"
+  category: "Media & Photos"
   description: "Personal media server with apps on just about every device."
   upstream_url: "https://github.com/MediaBrowser/Emby"
   web_url: "https://emby.media/"
